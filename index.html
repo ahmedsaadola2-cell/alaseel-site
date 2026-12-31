@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B33'/%3E%3Ctext x='32' y='44' font-size='32' font-weight='700' text-anchor='middle' fill='%23E4CD92' font-family='Arial'%3E%D8%A3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoPartsStore","name":"الأصيل لزيوت وفلاتر السيارات","telephone":"+201111188660","address":{"@type":"PostalAddress","streetAddress":"طريق الشعراء أمام صيدلية أبوشحاتة","addressCountry":"EG"},"openingHours":"Mo-Su 09:00-23:00"}
@@ -60,31 +60,34 @@
 </header>
 
 <main>
-  <section class="hero2" id="home">
-    <div class="hero2-wordwrap" aria-hidden="true"><span class="hero2-word">الأصيل</span></div>
-    <div class="hero2-stripes" aria-hidden="true"><i></i><i></i><i></i></div>
-
-    <div class="container hero2-inner">
-      <div class="hero2-top">
-        <span class="hero2-eyebrow"><b></b> زيوت · فلاتر · سوائل</span>
-        <span class="hero2-hint">اختار من 155 منتج</span>
-      </div>
-
-      <div class="hero2-stage">
-        <img class="hero2-product hero2-p2" src="assets/img/hero-2.png" alt="" aria-hidden="true">
-        <img class="hero2-product hero2-p1" src="assets/img/hero-1.png" alt="عبوة زيت محركات من الأصيل">
-        <span class="hero2-ring" aria-hidden="true"></span>
-      </div>
-
-      <div class="hero2-copy">
-        <h1>الأداء يبدأ من<br><em>الاختيار الصح</em></h1>
-        <p>زيوت محركات وفتيس، فلاتر، ومياه تبريد من أشهر الماركات العالمية. اختار، ضيف للسلة، وابعت الطلب على واتساب.</p>
-        <div class="hero2-actions">
-          <a class="btn btn-gold" href="#products">اكتشف المنتجات
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="eyebrow">زيوت وفلاتر السيارات</span>
+        <h1>الأداء يبدأ من <em>الاختيار الصح</em></h1>
+        <p class="hero-sub">اختار الزيت أو الفلتر المناسب لسيارتك من أشهر الماركات العالمية، ضيفه للسلة، وابعته لنا على واتساب ونجهزه لك.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">اكتشف المنتجات
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
           </a>
-          <a class="btn btn-line" href="https://wa.me/201111188660" target="_blank" rel="noopener">اسأل عن سيارتك</a>
+          <a class="btn btn-ghost" href="#showcase">شاهد المختارات</a>
         </div>
+        <div class="hero-points">
+          <span><i>✓</i> منتجات أصلية</span>
+          <span class="dot-sep">•</span>
+          <span><i>✓</i> ماركات عالمية</span>
+          <span class="dot-sep">•</span>
+          <span><i>✓</i> مساعدة في الاختيار</span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-glow"></div>
+        <div class="hero-ring"></div>
+        <img class="bottle bottle-back" src="assets/img/hero-2.png" alt="عبوة زيت محركات من الأصيل" width="230" height="300">
+        <img class="bottle bottle-main" src="assets/img/hero-1.png" alt="عبوة زيت محركات من الأصيل" width="300" height="380">
+        <div class="hero-tag tag-a"><b>100%</b><small>زيوت أصلية</small></div>
+        <div class="hero-tag tag-b"><b>12+</b><small>ماركة عالمية</small></div>
       </div>
     </div>
   </section>
@@ -216,22 +219,6 @@
         <p>اضغط على أي ماركة لعرض منتجاتها مباشرة.</p>
       </div>
       <div class="brand-grid" id="brandGrid"></div>
-    </div>
-  </section>
-
-  <section class="statement">
-    <div class="container statement-inner">
-      <div>
-        <span class="kicker" style="color:var(--gold-2)">الأصيل في سطر</span>
-        <h2>مش بس بتبيع زيت،<br>بنساعدك <em>تختار الصح</em></h2>
-        <p>اللزوجة الغلط أو الفلتر الغلط بيكلفك أكتر من فرق السعر. عشان كده كل منتج عندنا مكتوب قدامه المواصفة والحجم واللزوجة، ولو مش متأكد ابعتلنا موديل عربيتك على واتساب ونساعدك.</p>
-      </div>
-      <div class="statement-stats">
-        <div class="stat-card"><b>155</b><span>منتج في الكتالوج</span></div>
-        <div class="stat-card"><b>12+</b><span>ماركة عالمية</span></div>
-        <div class="stat-card"><b>10</b><span>فئات: زيوت، فلاتر، سوائل</span></div>
-        <div class="stat-card"><b>3</b><span>خطوات وتوصلك</span></div>
-      </div>
     </div>
   </section>
 
