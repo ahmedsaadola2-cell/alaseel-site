@@ -1,7 +1,0 @@
-node_modules/
-server/data/orders.jsonl
-server/data/orders.jsonl.tmp
-server/data/secret.key
-server/data/admin.json
-.env
-.DS_Store

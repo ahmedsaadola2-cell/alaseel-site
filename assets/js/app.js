@@ -6,7 +6,7 @@
 
   var PRODUCTS = window.ALASEEL_PRODUCTS || [];
   if ("IntersectionObserver" in window) document.documentElement.classList.add("io");
-  var WHATSAPP = "201111188660";
+  var WHATSAPP = "201000000000";
   var PAGE = 12;
 
   var state = { cat: "all", brand: "all", q: "", sort: "default", visible: PAGE };
@@ -491,6 +491,30 @@
   }
 
   var y = $("#year"); if (y) y.textContent = new Date().getFullYear();
+
+  /* ---------- hero parallax ---------- */
+  (function heroMotion() {
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    var p1 = document.querySelector(".hero2-p1");
+    var p2 = document.querySelector(".hero2-p2");
+    var word = document.querySelector(".hero2-word");
+    if (!p1) return;
+    var ticking = false;
+    function frame() {
+      var y = window.scrollY || window.pageYOffset;
+      if (y < 900) {
+        var k = Math.min(y / 500, 1);
+        p1.style.transform = "translateY(" + (y * -0.12) + "px) scale(" + (1 - k * 0.04) + ")";
+        if (p2) p2.style.transform = "translate(-38%," + (-6 - y * 0.05) + "%) rotate(-9deg)";
+        if (word) word.style.transform = "translateY(" + (y * 0.18) + "px) scale(" + (1 + k * 0.05) + ")";
+      }
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(frame); }
+    }, { passive: true });
+  })();
 
   /* ---------- boot ---------- */
   apiCheck();
